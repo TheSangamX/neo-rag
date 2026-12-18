@@ -5,12 +5,8 @@ import "@fontsource-variable/public-sans";
 import "./globals.css";
 
 // Full site address, needed so WhatsApp can load the preview image.
-// On Vercel this is filled in automatically; elsewhere set NEXT_PUBLIC_SITE_URL.
-const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ??
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : "http://localhost:3000");
+// On Render this is filled in automatically; elsewhere set NEXT_PUBLIC_SITE_URL.
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? process.env.RENDER_EXTERNAL_URL ?? "http://localhost:3000";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

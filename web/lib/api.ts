@@ -1,6 +1,8 @@
-// Talks to the Python backend (api.py in the neo-rag project).
+// Talks to the Python backend (api.py in the main folder).
+// When deployed, the website and the API share one address, so the URL is empty.
+// For local development, .env.local sets it to http://localhost:8000.
 
-export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:8000").replace(/\/$/, "");
+export const API_URL = (process.env.NEXT_PUBLIC_API_URL ?? "").replace(/\/$/, "");
 
 export type Source = {
   number: number;

@@ -1,0 +1,20 @@
+# One-click setup on Render: New > Blueprint > choose this repo.
+services:
+  - type: web
+    name: neo-research-desk
+    runtime: python
+    plan: free
+    buildCommand: pip install uv && uv sync --frozen && uv run ingest.py && cd web && npm ci && npm run build
+    startCommand: uv run uvicorn api:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: CHAT_MODEL
+        value: openai/gpt-oss-120b
+      - key: EMBEDDING_MODEL
+        value: gemini-embedding-001
+      - key: NODE_VERSION
+        value: "22"
