@@ -41,7 +41,7 @@ export function AnswerView({ id, answer, sources }: { id: string; answer: string
     <div className="answer">
       {isGap ? (
         <p className="gap-note">
-          {answer.trim()} The assistant only answers from public documents, so it says so instead of guessing.
+        {answer.trim().replace(/\s*\[\d+(?:\s*,\s*\d+)*\]/g, "")} The assistant only answers from public documents, so it says so instead of guessing.
         </p>
       ) : (
         <div className="prose">

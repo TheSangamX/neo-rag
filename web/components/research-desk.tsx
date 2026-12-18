@@ -3,7 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 
 import { AnswerView } from "@/components/answer-view";
+import { QuestionList } from "@/components/question-list";
 import { askQuestion, wakeUp, type Source } from "@/lib/api";
+import { QUESTION_COUNT } from "@/lib/questions";
 
 const SUGGESTIONS = [
   "How could IRDAI's commission cap proposal affect insurance brokers?",
@@ -31,6 +33,7 @@ export function ResearchDesk() {
   const [draft, setDraft] = useState("");
   const [server, setServer] = useState<ServerState>("checking");
   const lastRef = useRef<HTMLElement>(null);
+  const sheetRef = useRef<HTMLDialogElement>(null);
   const busy = exchanges.some((e) => e.status === "loading");
 
   // Wake the free backend as soon as the page opens, so the first answer is faster.
@@ -57,6 +60,12 @@ export function ResearchDesk() {
   useEffect(() => {
     lastRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
   }, [exchanges.length]);
+
+  // Used by the question list: on a phone, close the sheet first.
+  function pick(question: string) {
+    sheetRef.current?.close();
+    ask(question);
+  }
 
   async function ask(question: string) {
     const text = question.trim();
@@ -86,8 +95,13 @@ export function ResearchDesk() {
             <summary>How this works</summary>
             <div className="about-body">
               <ul>
-                <li>Answers come only from 85 public documents about Neo Risk, the Indian insurance broking market and Neo Group, collected on 16 December 2026.</li>
-                <li>Every fact is numbered and links to its source. If something isn&apos;t public, the assistant says so.</li>
+                <li>
+                  Answers come only from 85 public documents about Neo Risk, the Indian insurance broking market and Neo
+                  Group, collected on 16 December 2026.
+                </li>
+                <li>
+                  Every fact is numbered and links to its source. If something isn&apos;t public, the assistant says so.
+                </li>
                 <li>Search was tested on 35 questions: the right document was in the top 8 results for all 35.</li>
                 <li>Unofficial demo, not made or endorsed by Neo Risk or Neo Group. Not investment advice.</li>
               </ul>
@@ -102,53 +116,79 @@ export function ResearchDesk() {
         </div>
       </header>
 
-      <main className="column">
-        {exchanges.length === 0 ? (
-          <section className="intro" aria-labelledby="intro-title">
-            <h1 id="intro-title">Ask about Neo Risk and its market</h1>
-            <p className="lede">
-              A research assistant for the CEO&apos;s office. It answers from public sources only and shows where every
-              fact comes from.
-            </p>
-            <h2 className="suggest-title">Try one of these</h2>
-            <ul className="suggestions">
-              {SUGGESTIONS.map((s) => (
-                <li key={s}>
-                  <button type="button" onClick={() => ask(s)}>
-                    {s}
-                  </button>
-                </li>
-              ))}
-            </ul>
-          </section>
-        ) : (
-          <div className="thread" aria-live="polite">
-            {exchanges.map((e, index) => (
-              <article key={e.id} className="exchange" ref={index === exchanges.length - 1 ? lastRef : undefined}>
-                <h2 className="question">{e.question}</h2>
-                {e.status === "loading" && <p className="pending">Searching 85 public documents…</p>}
-                {e.status === "error" && (
-                  <div className="error-note">
-                    <p>{e.error}</p>
-                    <button type="button" onClick={() => ask(e.question)} disabled={busy}>
-                      Ask again
+      <div className="page">
+        <main className="column">
+          {exchanges.length === 0 ? (
+            <section className="intro" aria-labelledby="intro-title">
+              <h1 id="intro-title">Ask about Neo Risk and its market</h1>
+              <p className="lede">
+                A research assistant for the CEO&apos;s office. It answers from public sources only and shows where
+                every fact comes from.
+              </p>
+              <h2 className="suggest-title">Try one of these</h2>
+              <ul className="suggestions">
+                {SUGGESTIONS.map((s) => (
+                  <li key={s}>
+                    <button type="button" onClick={() => ask(s)}>
+                      {s}
                     </button>
-                  </div>
-                )}
-                {e.status === "done" && <AnswerView id={e.id} answer={e.answer ?? ""} sources={e.sources ?? []} />}
-              </article>
-            ))}
-          </div>
-        )}
-      </main>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : (
+            <div className="thread" aria-live="polite">
+              {exchanges.map((e, index) => (
+                <article key={e.id} className="exchange" ref={index === exchanges.length - 1 ? lastRef : undefined}>
+                  <h2 className="question">{e.question}</h2>
+                  {e.status === "loading" && <p className="pending">Searching 85 public documents…</p>}
+                  {e.status === "error" && (
+                    <div className="error-note">
+                      <p>{e.error}</p>
+                      <button type="button" onClick={() => ask(e.question)} disabled={busy}>
+                        Ask again
+                      </button>
+                    </div>
+                  )}
+                  {e.status === "done" && <AnswerView id={e.id} answer={e.answer ?? ""} sources={e.sources ?? []} />}
+                </article>
+              ))}
+            </div>
+          )}
+        </main>
+
+        <aside className="sidebar" aria-labelledby="sidebar-title">
+          <h2 id="sidebar-title">Questions you can ask</h2>
+          <p className="sidebar-note">The {QUESTION_COUNT} questions used to test the assistant. Tap one to ask it.</p>
+          <QuestionList onPick={pick} disabled={busy} />
+        </aside>
+      </div>
+
+      <dialog ref={sheetRef} className="sheet" aria-labelledby="sheet-title">
+        <div className="sheet-head">
+          <h2 id="sheet-title">Questions you can ask</h2>
+          <button type="button" onClick={() => sheetRef.current?.close()}>
+            Close
+          </button>
+        </div>
+        <div className="sheet-body">
+          <p className="sidebar-note">The {QUESTION_COUNT} questions used to test the assistant. Tap one to ask it.</p>
+          <QuestionList onPick={pick} disabled={busy} />
+        </div>
+      </dialog>
 
       <footer className="composer">
         <div className="composer-inner">
+          <button type="button" className="browse" onClick={() => sheetRef.current?.showModal()}>
+            See all {QUESTION_COUNT} questions
+          </button>
           {server === "waking" && (
             <p className="status">Starting the research service. The first answer can take up to a minute.</p>
           )}
           {server === "offline" && (
-            <p className="status">The research service isn&apos;t responding right now. You can still ask; it may wake up.</p>
+            <p className="status">
+              The research service isn&apos;t responding right now. You can still ask; it may wake up.
+            </p>
           )}
           <form
             onSubmit={(event) => {
