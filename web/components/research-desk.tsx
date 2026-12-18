@@ -7,7 +7,7 @@ import { askQuestion, wakeUp, type Source } from "@/lib/api";
 
 const SUGGESTIONS = [
   "How could IRDAI's commission cap proposal affect insurance brokers?",
-  "How does Neo Risk compare with Marsh India?",
+  "Who is Neo Risk's CEO and what is his background?",
   "What changed with Neo Risk's licence in 2026?",
   "What did Neo Group announce in 2026?",
   "What was Neo Risk's revenue last year?",

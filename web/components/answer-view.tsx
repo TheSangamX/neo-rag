@@ -3,7 +3,7 @@ import remarkGfm from "remark-gfm";
 
 import type { Source } from "@/lib/api";
 
-const NOT_FOUND = "I could not find this in public sources";
+const NOT_FOUND = "I could not find";
 
 // Turns "[1]", "[1][2]" and "[1, 2]" into links that jump to the matching source below.
 function linkCitations(text: string, id: string) {
