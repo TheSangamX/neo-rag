@@ -43,7 +43,7 @@ Neo Risk Management & Insurance Brokers has a public mobile app called "Neo: Emp
 
 ### Nitin Mehta, Co-founder and CEO of Neo Risk | Date: 2026-12-16 | Source: https://www.neoinsurance.co.in/about.html
 Date basis: accessed
-Nitin Mehta is Co-founder, Chief Executive Officer and Principal Officer of Neo Risk Management & Insurance Brokers. The company website credits him with more than two decades in insurance. He was previously President at Marsh India and helped establish the insurers ICICI Lombard and Bharti AXA. A RocketReach profile lists him at Marsh McLennan from 2011 to 2023 and at Bharti AXA General Insurance from 2008 to 2011 (https://rocketreach.co/nitin-mehta-email_17319758, undated, accessed 2026-12-16; unverified). Registry data lists him as a director of Neo Risk since its incorporation on 11 December 2023 (https://www.thecompanycheck.com/company/neo-risk-management-and-insurance-brokers-private-limited/U66220MH2023PTC415217, undated, accessed 2026-12-16). He is a different person from Nitin Jain, who founded Neo Group and is also a Neo Risk director.
+Nitin Mehta is Co-founder, Chief Executive Officer and Principal Officer of Neo Risk Management & Insurance Brokers. The company website credits him with more than two decades in insurance. He was previously President at Marsh India and helped establish the insurers ICICI Lombard and Bharti AXA. Third-party profiles place him at Marsh McLennan until 2023 and earlier at Bharti AXA General Insurance (unverified). Registry data lists him as a director of Neo Risk since its incorporation on 11 December 2023 (https://www.thecompanycheck.com/company/neo-risk-management-and-insurance-brokers-private-limited/U66220MH2023PTC415217, undated, accessed 2026-12-16). He is a different person from Nitin Jain, who founded Neo Group and is also a Neo Risk director.
 
 ### Neo Risk executive directors and managing directors | Date: 2026-12-16 | Source: https://www.neoinsurance.co.in/about.html
 Date basis: accessed
@@ -75,9 +75,9 @@ Key public events for Neo Risk Management & Insurance Brokers, in date order:
 - 14 April 2026: news report that Neo Risk had received a composite broker licence, adding reinsurance broking (the grant date itself is not stated).
 No public announcements of acquisitions, external funding rounds or new offices were found for Neo Risk itself.
 
-### Neo Risk and cyber insurance | Date: 2026-12-16 | Source: https://www.linkedin.com/in/arvind-kumar-sharma-11a37227/
+### Neo Risk and cyber insurance | Date: 2026-12-16 | Source: https://www.neoinsurance.co.in/commercial-risks.html
 Date basis: accessed
-Cyber risk is one of the commercial lines that Neo Risk Management & Insurance Brokers lists on its website (https://www.neoinsurance.co.in/commercial-risks.html, undated, accessed 2026-12-16). In 2026, posts by Neo Risk employees promoted a Financial Express piece featuring chief executive Nitin Mehta. According to those posts, he argued that companies need to rethink how they prepare for cyber threats and that cyber resilience belongs on the board's agenda. The article itself was not opened, so its exact title, date and wording are unverified. Employee activity on LinkedIn also shows a Neo Risk opening for a cyber insurance business development role in Bengaluru (https://www.linkedin.com/in/rahul-kumar-7885031, undated, accessed 2026-12-16). Together these suggest that cyber insurance is an active area for Neo Risk, but the company has published no cyber premium or client numbers.
+Cyber risk is one of the commercial lines that Neo Risk Management & Insurance Brokers lists on its website, alongside property, marine, liability, trade credit and crime cover. The page shows no publication date. In 2026, public LinkedIn posts by Neo Risk employees promoted a Financial Express piece featuring chief executive Nitin Mehta. According to those posts, he argued that companies need to rethink how they prepare for cyber threats and that cyber resilience belongs on the board's agenda. The article itself was not opened, so its exact title, date and wording are unverified. Employee posts also mentioned an opening for a cyber insurance business development role in Bengaluru (unverified). Together these suggest that cyber insurance is an active area for Neo Risk, but the company has published no cyber premium or client numbers.
 
 ### Neo Insurance Broking Private Limited: related earlier entity | Date: 2026-12-16 | Source: https://www.tofler.in/neo-insurance-broking-private-limited/company/U67200MH2022PTC389932
 Date basis: accessed
@@ -93,7 +93,7 @@ These facts about Neo Risk Management & Insurance Brokers were not found in publ
 - A full list of offices.
 - Awards, hiring targets and growth targets.
 - Any artificial intelligence project.
-Team size is uncertain. RocketReach shows 58 employees (https://rocketreach.co/neo-risk-management-insurance-brokers-profile_b73d79b9c7f8cc21), and ZoomInfo shows 11–50 (https://www.zoominfo.com/p/Niraj-Jha/15596635938). Both are undated third-party estimates and unverified. Neo Group's headcount of more than 1,000 is a group figure and should not be used for Neo Risk. Tracxn names a different founder and 2024 as the founding year, which conflicts with the company website and registry data.
+Team size is uncertain. RocketReach shows 58 employees (https://rocketreach.co/neo-risk-management-insurance-brokers-profile_b73d79b9c7f8cc21), and ZoomInfo shows 11–50. Both are undated third-party estimates and unverified. Neo Group's headcount of more than 1,000 is a group figure and should not be used for Neo Risk. Tracxn names a different founder and 2024 as the founding year, which conflicts with the company website and registry data.
 
 ## Section 2: Insurance Broking Competitors
 
@@ -130,13 +130,14 @@ Plum is the closer comparison for Neo Risk's employee benefits app. Plum publish
 
 ### Neo Risk compared with other insurance brokers | Date: 2026-12-16 | Source: https://www.neoinsurance.co.in/about.html
 Date basis: accessed
-How Neo Risk Management & Insurance Brokers compares with rivals on public facts:
-- Age: Neo Risk was incorporated in 2023; Marsh India began in 2003, Howden India in 2004 and Prudent in 1982.
-- Licence: Neo Risk has been a composite broker since 2026. Marsh India, Aon India and WTW India are also composite brokers. The licence type of Howden India and Prudent was not stated in the sources.
-- Staff: Howden India has 517 and Aon India more than 850; Neo Risk has published no number, and third-party estimates are below 60 (unverified).
-- Services: commercial risk and employee benefits, with reinsurance newly added.
-- Experience: most published Neo Risk leader profiles include time at Marsh.
-Supporting sources: https://www.plumhq.com/blog/group-health-insurance-brokers (4 May 2026), https://news.ventureintelligence.com/ma/uk-based-howden-group-eyes-acquisitions-of-insurance-brokers-in-india (20 November 2026). Premium and revenue cannot be compared because Neo Risk has not published them.
+How Neo Risk Management & Insurance Brokers compares with rivals on public facts. Each line covers one company only:
+- Neo Risk: incorporated 2023; composite broker since 2026; staff not published (third-party estimates below 60, unverified); commercial risk and employee benefits, with reinsurance newly added.
+- Marsh India: began 2003; composite broker; more than 670 staff (Plum) or more than 1,300 (older CB Insights figure); corporate risk, employee benefits and reinsurance.
+- Aon India: start year not stated; composite broker; more than 850 staff; commercial risk, health solutions and reinsurance.
+- Howden India: began 2004; licence type not stated; 517 staff; insurance, reinsurance and specialty risk.
+- Prudent: began 1982; licence type not stated; staff not stated; group medical, liability, marine, property and reinsurance.
+- WTW India: start year not stated; composite broker; staff not stated; benefits broking with retirement and rewards consulting.
+Most published Neo Risk leader profiles include time at Marsh. Premium and revenue cannot be compared because Neo Risk has not published them. Supporting sources: https://www.plumhq.com/blog/group-health-insurance-brokers (4 May 2026), https://news.ventureintelligence.com/ma/uk-based-howden-group-eyes-acquisitions-of-insurance-brokers-in-india (20 November 2026), https://www.kenresearch.com/competition-benchmarking/india-insurance-broking-and-advisory-insurer-partnerships-customer-segments-market-share-2025 (approximately 15 February 2026).
 
 ## Section 3: Insurance Industry and Regulation
 
@@ -185,6 +186,18 @@ All are secondary estimates and unverified. Cyber is one of the lines offered by
 Date basis: approximate
 Insurance broking is led worldwide by a few large groups. AM Best's ranking by 2025 revenue, reported by Atlas Magazine, puts Marsh first (US$26.98 billion), then Aon (US$17.2 billion), Arthur J. Gallagher (US$13.8 billion) and WTW (US$9.71 billion). Howden is eighth (US$4.84 billion). All five operate in India. The Indian market is also crowded: the Insurance Brokers Association of India represents 798 brokers (https://flipit.money/flips/irdais-planned-distribution-reforms-may-harm-policyholders-and-stall-growth, approximately 30 September 2026). Two forces may speed up mergers: Howden is looking for Indian acquisitions (https://news.ventureintelligence.com/ma/uk-based-howden-group-eyes-acquisitions-of-insurance-brokers-in-india, 20 November 2026), and brokers themselves warn that commission caps could trigger consolidation. Neo Risk Management & Insurance Brokers has announced no merger or acquisition plans.
 
+
+
+
+
+
+
+
+
+
+
+
+
 ## Section 4: Neo Group Company Overview
 
 ### What is Neo Group: overview | Date: 2026-12-15 | Source: https://m.thewire.in/article/ptiprnews/neo-group-appoints-santosh-pandey-as-co-founder-ceo-neo-equities
@@ -194,8 +207,8 @@ Neo Group (Neo Wealth and Asset Management) is a financial services group based 
 - Alternative funds through Neo Alternative Asset Managers: private credit, infrastructure and private equity secondaries.
 - Investment banking, announced in November 2026 (https://aninews.in/news/business/neo-group-forays-into-investment-banking-appoints-mr-vikas-khattar-as-co-founder-and-executive-vice-chairman20261104171506/).
 - Equities research and execution through Neo Equities, announced in December 2026.
-- Insurance broking through the associated company Neo Risk Management & Insurance Brokers, led by Nitin Mehta (https://www.neoinsurance.co.in/about.html, undated, accessed 2026-12-16).
-Neo Group claims about ₹1,46,000 crore of total client assets at 30 September 2026 and more than 1,000 professionals. Its investors include Peak XV Partners, MUFG Bank and TVS Capital (https://www.business-standard.com/amp/content/press-releases-ani/neo-group-secures-approximately-inr-350-crore-in-new-funding-in-a-round-led-by-peak-xv-partners-126071601238_1.html, 16 July 2026).
+- Insurance broking: the associated company Neo Risk Management & Insurance Brokers, led by Nitin Mehta, shares Neo Group's address and has Nitin Jain as a director, but Neo Group's ownership stake in it is not public (https://www.neoinsurance.co.in/about.html, undated, accessed 2026-12-16).
+Neo Group claims about ₹1,46,000 crore of total client assets (money it advises on and manages, combined) at 30 September 2026 and more than 1,000 professionals. Its investors include Peak XV Partners, MUFG Bank and TVS Capital (https://www.business-standard.com/amp/content/press-releases-ani/neo-group-secures-approximately-inr-350-crore-in-new-funding-in-a-round-led-by-peak-xv-partners-126071601238_1.html, 16 July 2026).
 
 ### Neo Group founding, launch and mission | Date: 2022-05-06 | Source: https://www.devdiscourse.com/article/business/2027395-finance-industry-veteran-nitin-jain-launches-asset-management-and-financial-advisory-company---neo-group
 Date basis: published
@@ -373,6 +386,17 @@ On 15 December 2026, Neo Group appointed Santosh Pandey as Co-Founder and CEO of
 ### Neo Group awards and recognition: no verified awards found | Date: 2026-12-16 | Source: https://www.neo.group/people/shajikumar-devakar
 Date basis: accessed
 No independently verified corporate award for Neo Group was found in the public sources reviewed for 2021 to 2026. Neo Group's website lists an ET Best Leader Award from 2018 for Shajikumar Devakar, but he received it before joining Neo. A 2025 "India's Greatest Brands" profile of Neo Wealth and Asset Management appears promotional and is unverified as an award (https://www.theindiasgreatestbrands.com/wp-content/uploads/2025/05/Neo-Wealth-and-Asset-Management.pdf). Neo Group's LinkedIn posts were not reviewed systematically, and no corporate award was found for Neo Risk Management & Insurance Brokers either. The assistant should say that no verified awards were found, not that no awards exist.
+
+
+
+
+
+
+
+
+
+
+
 
 ## Section 7: Neo Group Leadership
 
