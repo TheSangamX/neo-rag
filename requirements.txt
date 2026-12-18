@@ -4,3 +4,5 @@ langchain-google-genai==4.6.0
 streamlit==1.68.0
 python-dotenv==1.2.4
 langchain-groq==1.2.1
+fastapi==0.168.3
+uvicorn==0.58.0
